@@ -9,15 +9,15 @@
 Thanks for stopping by! Here's what Krynetic brings to the table:
 
 ### 🧠 Core Vision
-- ⚡ In-memory + disk-backed hybrid engine  
+- ⚡ In-memory (performance) + disk-backed hybrid engine (persistence)  
 - 🔄 Real-time reactive data updates  
-- 🧩 Pluggable protocol emulators (SQL, FTP, Redis, Kafka, etc.)
+- 🧩 Pluggable protocol emulators (HTTP, GraphQL, WCF, gRCP, MQTT, etc.)
 - 🗂️ Recursive dictionary storage model
 
 ---
 
 ### 📦 Features at a Glance
-✅ Get Set Subscribe model  
+✅ Get and Set + Subscribe model  
 ✅ Built in functions  
 ✅ Expression system 
 
@@ -29,6 +29,10 @@ Thanks for stopping by! Here's what Krynetic brings to the table:
 - 🌍 Server-ready, socket-based architecture  
 - 🧪 Designed for advanced devs, testers, and collaborators  
 - 🧱 Zero external DB dependencies
+
+### Foundation
+
+**The idea started with a practical need**: sending data from **Tibber** into a local **MQTT** broker, then forwarding it to **Homey Smart Home**. No MQTT server could process or compute incoming values, and writing a separate app just to handle calculations felt unnecessary. That gap became the foundation of Krynetic.
 
 ---
 
